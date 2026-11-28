@@ -39,6 +39,12 @@ Una página única obligaría a que la política del contador de tejido hablara 
 tokens y servidores, y bastaría con que una app cambiara para dejar el texto
 mal para todas.
 
+## Páginas de soporte
+
+App Store Connect también pide una URL de soporte por app. Van en `support/`,
+una por app, con el correo de contacto y preguntas frecuentes: por ejemplo
+`support/komareader.html`, que se publica en `/support/komareader/`.
+
 ## Indexación
 
 `robots.txt` pide a los buscadores que no indexen el sitio. Las páginas siguen
